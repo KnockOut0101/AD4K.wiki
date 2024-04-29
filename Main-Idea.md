@@ -21,3 +21,4 @@ Card based, turn based, fighting game.
 ### Rules
 * Can only play 1 move card per turn
 * Can only play 1 mod card per turn
+* must play 1 move and 1 mod card
